@@ -42,7 +42,6 @@
       "js": [
         "shared/presets.js",
         "shared/theme.js",
-        "shared/profanity.js",
         "content/content.js",
         "content/profanity-filter.js"
       ],
